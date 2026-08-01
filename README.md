@@ -35,7 +35,7 @@ The material was built from scratch — researched, structured, and hand-illustr
 
 ## 📄 File
 
-- [`Fundamentos Da Inteligência Artificial 4.pdf`](./Fundamentos%20Da%20Inteligência%20Artificial%204.pdf) — the full 10-page handbook
+- [`Fundamentos Da Inteligência Artificial 4.pdf`](https://github.com/guilhermeperatelli38/Artificial-Intelligence-Guide/blob/main/Fundamentos%20Da%20Intelige%CC%82ncia%20Artificial%204.pdf) — the full 10-page handbook
 
 ## ✍️ Author
 
